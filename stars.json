@@ -7,43 +7,43 @@
   },
   {
     "full_name": "affaan-m/ECC",
-    "stargazers_count": 311487,
-    "open_issues_count": 231,
-    "forks_count": 45761
+    "stargazers_count": 314354,
+    "open_issues_count": 257,
+    "forks_count": 46125
   },
   {
     "full_name": "TencentCloud/TencentDB-Agent-Memory",
-    "stargazers_count": 31221,
-    "open_issues_count": 850,
-    "forks_count": 3064
+    "stargazers_count": 31301,
+    "open_issues_count": 868,
+    "forks_count": 3074
   },
   {
     "full_name": "ggml-org/whisper.cpp",
-    "stargazers_count": 55576,
-    "open_issues_count": 368,
-    "forks_count": 6359
+    "stargazers_count": 55748,
+    "open_issues_count": 371,
+    "forks_count": 6378
   },
   {
     "full_name": "Vladimir-Urik/OxMgr",
-    "stargazers_count": 315,
-    "open_issues_count": 16,
+    "stargazers_count": 317,
+    "open_issues_count": 9,
     "forks_count": 25
   },
   {
     "full_name": "cheaper-inference/OmniRoute",
-    "stargazers_count": 90639,
-    "open_issues_count": 955,
-    "forks_count": 14121
+    "stargazers_count": 91629,
+    "open_issues_count": 1095,
+    "forks_count": 14354
   },
   {
     "full_name": "bbernhard/signal-cli-rest-api",
-    "stargazers_count": 2936,
-    "open_issues_count": 167,
-    "forks_count": 319
+    "stargazers_count": 2941,
+    "open_issues_count": 168,
+    "forks_count": 320
   },
   {
     "full_name": "stupside/castor",
-    "stargazers_count": 2554,
+    "stargazers_count": 2558,
     "open_issues_count": 16,
     "forks_count": 104
   },
@@ -55,15 +55,15 @@
   },
   {
     "full_name": "kunchenguid/lavish-axi",
-    "stargazers_count": 4677,
-    "open_issues_count": 78,
-    "forks_count": 441
+    "stargazers_count": 4700,
+    "open_issues_count": 79,
+    "forks_count": 446
   },
   {
     "full_name": "headroomlabs-ai/headroom",
-    "stargazers_count": 80970,
-    "open_issues_count": 337,
-    "forks_count": 6359
+    "stargazers_count": 81255,
+    "open_issues_count": 349,
+    "forks_count": 6391
   },
   {
     "full_name": "Zackptg5/Disable_Dm-Verity_ForceEncrypt",
@@ -73,15 +73,15 @@
   },
   {
     "full_name": "ritesh-kanwar/Cashiro",
-    "stargazers_count": 213,
-    "open_issues_count": 103,
+    "stargazers_count": 215,
+    "open_issues_count": 102,
     "forks_count": 53
   },
   {
     "full_name": "florisboard/florisboard",
-    "stargazers_count": 8805,
+    "stargazers_count": 8817,
     "open_issues_count": 476,
-    "forks_count": 773
+    "forks_count": 780
   },
   {
     "full_name": "NakliTechie/KanZen",
@@ -91,9 +91,9 @@
   },
   {
     "full_name": "localsend/localsend",
-    "stargazers_count": 101102,
-    "open_issues_count": 1048,
-    "forks_count": 5843
+    "stargazers_count": 101776,
+    "open_issues_count": 1069,
+    "forks_count": 5912
   },
   {
     "full_name": "NakliTechie/LocalMind",
@@ -109,33 +109,33 @@
   },
   {
     "full_name": "rtk-ai/rtk",
-    "stargazers_count": 87995,
-    "open_issues_count": 1742,
-    "forks_count": 5658
+    "stargazers_count": 88417,
+    "open_issues_count": 1729,
+    "forks_count": 5702
   },
   {
     "full_name": "pranshuparmar/witr",
-    "stargazers_count": 23457,
-    "open_issues_count": 6,
-    "forks_count": 833
+    "stargazers_count": 23522,
+    "open_issues_count": 12,
+    "forks_count": 835
   },
   {
     "full_name": "plaid/sandbox-custom-users",
-    "stargazers_count": 84,
-    "open_issues_count": 2,
+    "stargazers_count": 85,
+    "open_issues_count": 1,
     "forks_count": 75
   },
   {
     "full_name": "tabulapdf/tabula-java",
-    "stargazers_count": 2044,
+    "stargazers_count": 2043,
     "open_issues_count": 197,
     "forks_count": 453
   },
   {
     "full_name": "StateSmith/StateSmith",
-    "stargazers_count": 958,
+    "stargazers_count": 961,
     "open_issues_count": 133,
-    "forks_count": 96
+    "forks_count": 97
   },
   {
     "full_name": "kellyjonbrazil/jtbl",
@@ -158,7 +158,7 @@
   {
     "full_name": "grpc/grpc-java",
     "stargazers_count": 12080,
-    "open_issues_count": 555,
+    "open_issues_count": 557,
     "forks_count": 4014
   },
   {
@@ -170,13 +170,13 @@
   {
     "full_name": "warrenday/graphql-network-inspector",
     "stargazers_count": 592,
-    "open_issues_count": 32,
+    "open_issues_count": 31,
     "forks_count": 79
   },
   {
     "full_name": "raycast/extensions",
-    "stargazers_count": 7855,
-    "open_issues_count": 1605,
-    "forks_count": 7729
+    "stargazers_count": 7860,
+    "open_issues_count": 1662,
+    "forks_count": 7817
   }
 ]
