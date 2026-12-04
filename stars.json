@@ -7,63 +7,63 @@
   },
   {
     "full_name": "affaan-m/ECC",
-    "stargazers_count": 314354,
-    "open_issues_count": 257,
-    "forks_count": 46125
+    "stargazers_count": 316283,
+    "open_issues_count": 279,
+    "forks_count": 46326
   },
   {
     "full_name": "TencentCloud/TencentDB-Agent-Memory",
-    "stargazers_count": 31301,
-    "open_issues_count": 868,
-    "forks_count": 3074
+    "stargazers_count": 31343,
+    "open_issues_count": 861,
+    "forks_count": 3080
   },
   {
     "full_name": "ggml-org/whisper.cpp",
-    "stargazers_count": 55748,
-    "open_issues_count": 371,
-    "forks_count": 6378
+    "stargazers_count": 55876,
+    "open_issues_count": 375,
+    "forks_count": 6393
   },
   {
     "full_name": "Vladimir-Urik/OxMgr",
-    "stargazers_count": 317,
-    "open_issues_count": 9,
+    "stargazers_count": 320,
+    "open_issues_count": 8,
     "forks_count": 25
   },
   {
     "full_name": "cheaper-inference/OmniRoute",
-    "stargazers_count": 91629,
-    "open_issues_count": 1095,
-    "forks_count": 14354
+    "stargazers_count": 92176,
+    "open_issues_count": 1087,
+    "forks_count": 14478
   },
   {
     "full_name": "bbernhard/signal-cli-rest-api",
-    "stargazers_count": 2941,
-    "open_issues_count": 168,
-    "forks_count": 320
+    "stargazers_count": 2947,
+    "open_issues_count": 169,
+    "forks_count": 321
   },
   {
     "full_name": "stupside/castor",
-    "stargazers_count": 2558,
+    "stargazers_count": 2561,
     "open_issues_count": 16,
     "forks_count": 104
   },
   {
     "full_name": "erkserkserks/openboard",
-    "stargazers_count": 238,
+    "stargazers_count": 239,
     "open_issues_count": 8,
     "forks_count": 13
   },
   {
     "full_name": "kunchenguid/lavish-axi",
-    "stargazers_count": 4700,
-    "open_issues_count": 79,
-    "forks_count": 446
+    "stargazers_count": 4712,
+    "open_issues_count": 78,
+    "forks_count": 448
   },
   {
     "full_name": "headroomlabs-ai/headroom",
-    "stargazers_count": 81255,
-    "open_issues_count": 349,
-    "forks_count": 6391
+    "stargazers_count": 81484,
+    "open_issues_count": 391,
+    "forks_count": 6429
   },
   {
     "full_name": "Zackptg5/Disable_Dm-Verity_ForceEncrypt",
@@ -73,15 +73,15 @@
   },
   {
     "full_name": "ritesh-kanwar/Cashiro",
-    "stargazers_count": 215,
-    "open_issues_count": 102,
+    "stargazers_count": 216,
+    "open_issues_count": 103,
     "forks_count": 53
   },
   {
     "full_name": "florisboard/florisboard",
-    "stargazers_count": 8817,
+    "stargazers_count": 8829,
     "open_issues_count": 476,
-    "forks_count": 780
+    "forks_count": 781
   },
   {
     "full_name": "NakliTechie/KanZen",
@@ -91,9 +91,9 @@
   },
   {
     "full_name": "localsend/localsend",
-    "stargazers_count": 101776,
-    "open_issues_count": 1069,
-    "forks_count": 5912
+    "stargazers_count": 102186,
+    "open_issues_count": 1075,
+    "forks_count": 5943
   },
   {
     "full_name": "NakliTechie/LocalMind",
@@ -109,21 +109,21 @@
   },
   {
     "full_name": "rtk-ai/rtk",
-    "stargazers_count": 88417,
-    "open_issues_count": 1729,
-    "forks_count": 5702
+    "stargazers_count": 88763,
+    "open_issues_count": 1749,
+    "forks_count": 5727
   },
   {
     "full_name": "pranshuparmar/witr",
-    "stargazers_count": 23522,
-    "open_issues_count": 12,
-    "forks_count": 835
+    "stargazers_count": 23548,
+    "open_issues_count": 11,
+    "forks_count": 834
   },
   {
     "full_name": "plaid/sandbox-custom-users",
-    "stargazers_count": 85,
+    "stargazers_count": 86,
     "open_issues_count": 1,
-    "forks_count": 75
+    "forks_count": 76
   },
   {
     "full_name": "tabulapdf/tabula-java",
@@ -157,9 +157,9 @@
   },
   {
     "full_name": "grpc/grpc-java",
-    "stargazers_count": 12080,
-    "open_issues_count": 557,
-    "forks_count": 4014
+    "stargazers_count": 12081,
+    "open_issues_count": 560,
+    "forks_count": 4016
   },
   {
     "full_name": "smithoss/gonymizer",
@@ -169,14 +169,14 @@
   },
   {
     "full_name": "warrenday/graphql-network-inspector",
-    "stargazers_count": 592,
+    "stargazers_count": 591,
     "open_issues_count": 31,
     "forks_count": 79
   },
   {
     "full_name": "raycast/extensions",
-    "stargazers_count": 7860,
-    "open_issues_count": 1662,
-    "forks_count": 7817
+    "stargazers_count": 7869,
+    "open_issues_count": 1637,
+    "forks_count": 7896
   }
 ]
